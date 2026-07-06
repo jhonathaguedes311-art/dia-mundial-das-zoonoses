@@ -1,0 +1,122 @@
+/* Folha de estilo do meu site sobre as Zoonoses */
+/* Feito por: (coloque seu nome) - UCB */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eaf6f2;
+    margin: 0px;
+    color: #333333;
+}
+
+/* CABECALHO / BANNER */
+.cabecalho {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.cabecalho img {
+    width: 100%;
+    max-width: 1000px;
+    border: 2px solid #3c9682;
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.logo img {
+    width: 90px;
+    height: 90px;
+}
+
+/* MENU DE NAVEGACAO */
+.menu {
+    background-color: #3c9682;
+    text-align: center;
+    padding: 12px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: #ffdc64;
+    text-decoration: underline;
+}
+
+/* CONTEUDO - margens laterais de 15% */
+.conteudo {
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #cccccc;
+}
+
+h1 {
+    color: #2c6e5f;
+}
+
+h2 {
+    color: #3c9682;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* tabela simples */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+table, td, th {
+    border: 1px solid #3c9682;
+}
+
+th {
+    background-color: #3c9682;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+/* destaque */
+.aviso {
+    background-color: #fff7d6;
+    border: 1px dashed #e0a800;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+/* RODAPE */
+.rodape {
+    background-color: #2c6e5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
